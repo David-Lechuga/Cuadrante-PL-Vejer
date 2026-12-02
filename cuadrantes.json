@@ -1,5 +1,5 @@
 {
-  "actualizado": "29/11/2026 10:19:07",
+  "actualizado": "02/12/2026 14:18:23",
   "cuadrantes": {
     "ENERO": [
       {
@@ -31685,7 +31685,7 @@
       {
         "agente": "PATRICIA",
         "dia": 30,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "J.G. GUNDIN",
@@ -31835,7 +31835,7 @@
       {
         "agente": "J.G. GUNDIN",
         "dia": 30,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "JOSE MARIA",
@@ -33785,7 +33785,7 @@
       {
         "agente": "JOSE M. PUPO",
         "dia": 30,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "A. CAAMAÑO",
@@ -34085,7 +34085,7 @@
       {
         "agente": "OFICIAL CORTABARRA",
         "dia": 30,
-        "turno": "N"
+        "turno": "CM"
       },
       {
         "agente": "SAMUEL PEREZ",
@@ -34657,7 +34657,7 @@
       {
         "agente": "J.G. GUNDIN",
         "dia": 4,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "J.G. GUNDIN",
@@ -34797,7 +34797,7 @@
       {
         "agente": "JOSE MARIA",
         "dia": 1,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "JOSE MARIA",
@@ -34807,7 +34807,7 @@
       {
         "agente": "JOSE MARIA",
         "dia": 3,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "JOSE MARIA",
@@ -34822,7 +34822,7 @@
       {
         "agente": "JOSE MARIA",
         "dia": 6,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "JOSE MARIA",
@@ -35132,7 +35132,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 6,
-        "turno": "N"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35152,12 +35152,12 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 10,
-        "turno": "M"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
         "dia": 11,
-        "turno": "N"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35277,7 +35277,7 @@
       {
         "agente": "ANA ANDRADES",
         "dia": 4,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "ANA ANDRADES",
@@ -35432,7 +35432,7 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 4,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35447,7 +35447,7 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 7,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35587,7 +35587,7 @@
       {
         "agente": "PEDRO GUERRERO",
         "dia": 4,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "PEDRO GUERRERO",
@@ -35737,12 +35737,12 @@
       {
         "agente": "J.A. CORREA",
         "dia": 3,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "J.A. CORREA",
         "dia": 4,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "J.A. CORREA",
@@ -35882,12 +35882,12 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 1,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 2,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -35897,22 +35897,22 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 4,
-        "turno": "M"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 5,
-        "turno": "N"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 6,
-        "turno": "D"
+        "turno": "LD"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 7,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -35922,22 +35922,22 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 9,
-        "turno": "M"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 10,
-        "turno": "N"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 11,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 12,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -35947,22 +35947,22 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 14,
-        "turno": "M"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 15,
-        "turno": "N"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 16,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 17,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -35972,22 +35972,22 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 19,
-        "turno": "M"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 20,
-        "turno": "N"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 21,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 22,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -35997,22 +35997,22 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 24,
-        "turno": "M"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 25,
-        "turno": "N"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 26,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 27,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -36022,17 +36022,17 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 29,
-        "turno": "M"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 30,
-        "turno": "N"
+        "turno": "D"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 31,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "SARMIENTO",
@@ -36407,12 +36407,12 @@
       {
         "agente": "VICTOR GUERRA",
         "dia": 13,
-        "turno": "M"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
         "dia": 14,
-        "turno": "N"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
@@ -36972,7 +36972,7 @@
       {
         "agente": "OFICIAL CORTABARRA",
         "dia": 2,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "OFICIAL CORTABARRA",
@@ -37273,111 +37273,6 @@
         "agente": "SAMUEL PEREZ",
         "dia": 31,
         "turno": "VA"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 1,
-        "turno": "M"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 2,
-        "turno": "N"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 3,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 4,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 5,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 6,
-        "turno": "M"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 7,
-        "turno": "N"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 8,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 9,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 10,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 11,
-        "turno": "M"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 12,
-        "turno": "N"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 13,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 14,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 15,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 16,
-        "turno": "M"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 17,
-        "turno": "N"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 18,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 19,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 20,
-        "turno": "D"
-      },
-      {
-        "agente": "FRANCISCO ASENCIO",
-        "dia": 21,
-        "turno": "M"
       },
       {
         "agente": "FRANCISCO ASENCIO",
