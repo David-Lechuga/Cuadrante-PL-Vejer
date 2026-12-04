@@ -1,5 +1,5 @@
 {
-  "actualizado": "02/12/2026 14:18:23",
+  "actualizado": "04/12/2026 13:54:54",
   "cuadrantes": {
     "ENERO": [
       {
@@ -34677,7 +34677,7 @@
       {
         "agente": "J.G. GUNDIN",
         "dia": 8,
-        "turno": "M"
+        "turno": "HJ"
       },
       {
         "agente": "J.G. GUNDIN",
@@ -34832,7 +34832,7 @@
       {
         "agente": "JOSE MARIA",
         "dia": 8,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "JOSE MARIA",
@@ -35137,7 +35137,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 7,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35302,7 +35302,7 @@
       {
         "agente": "ANA ANDRADES",
         "dia": 9,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "ANA ANDRADES",
@@ -35437,7 +35437,7 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 5,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35762,12 +35762,12 @@
       {
         "agente": "J.A. CORREA",
         "dia": 8,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "J.A. CORREA",
         "dia": 9,
-        "turno": "N"
+        "turno": "HS"
       },
       {
         "agente": "J.A. CORREA",
@@ -35912,7 +35912,7 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 7,
-        "turno": "M"
+        "turno": "HP"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -36232,7 +36232,7 @@
       {
         "agente": "ANTONIO MALIA",
         "dia": 9,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "ANTONIO MALIA",
@@ -36537,7 +36537,7 @@
       {
         "agente": "OFICIAL MUÑOZ",
         "dia": 8,
-        "turno": "VA"
+        "turno": "HM"
       },
       {
         "agente": "OFICIAL MUÑOZ",
@@ -36677,7 +36677,7 @@
       {
         "agente": "JOSE M. PUPO",
         "dia": 5,
-        "turno": "VA"
+        "turno": "HN"
       },
       {
         "agente": "JOSE M. PUPO",
@@ -36987,7 +36987,7 @@
       {
         "agente": "OFICIAL CORTABARRA",
         "dia": 5,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "OFICIAL CORTABARRA",
@@ -36997,7 +36997,7 @@
       {
         "agente": "OFICIAL CORTABARRA",
         "dia": 7,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "OFICIAL CORTABARRA",
