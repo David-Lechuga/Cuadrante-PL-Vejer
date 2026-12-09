@@ -1,5 +1,5 @@
 {
-  "actualizado": "07/12/2026 13:15:17",
+  "actualizado": "09/12/2026 17:02:23",
   "cuadrantes": {
     "ENERO": [
       {
@@ -34847,7 +34847,7 @@
       {
         "agente": "JOSE MARIA",
         "dia": 11,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "JOSE MARIA",
@@ -34857,7 +34857,7 @@
       {
         "agente": "JOSE MARIA",
         "dia": 13,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "JOSE MARIA",
@@ -35162,7 +35162,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 12,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35177,12 +35177,12 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 15,
-        "turno": "M"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
         "dia": 16,
-        "turno": "N"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35207,7 +35207,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 21,
-        "turno": "N"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35232,7 +35232,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 26,
-        "turno": "N"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35252,7 +35252,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 30,
-        "turno": "M"
+        "turno": "AF"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35462,7 +35462,7 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 10,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35617,7 +35617,7 @@
       {
         "agente": "PEDRO GUERRERO",
         "dia": 10,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "PEDRO GUERRERO",
@@ -35787,7 +35787,7 @@
       {
         "agente": "J.A. CORREA",
         "dia": 13,
-        "turno": "M"
+        "turno": "HS"
       },
       {
         "agente": "J.A. CORREA",
@@ -35932,12 +35932,12 @@
       {
         "agente": "DAVID LECHUGA",
         "dia": 11,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "DAVID LECHUGA",
         "dia": 12,
-        "turno": "M"
+        "turno": "HP"
       },
       {
         "agente": "DAVID LECHUGA",
@@ -36097,7 +36097,7 @@
       {
         "agente": "SARMIENTO",
         "dia": 13,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "SARMIENTO",
@@ -36247,12 +36247,12 @@
       {
         "agente": "ANTONIO MALIA",
         "dia": 12,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "ANTONIO MALIA",
         "dia": 13,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "ANTONIO MALIA",
@@ -36712,7 +36712,7 @@
       {
         "agente": "JOSE M. PUPO",
         "dia": 12,
-        "turno": "VA"
+        "turno": "HN"
       },
       {
         "agente": "JOSE M. PUPO",
