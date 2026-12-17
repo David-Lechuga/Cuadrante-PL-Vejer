@@ -1,5 +1,5 @@
 {
-  "actualizado": "09/12/2026 17:06:45",
+  "actualizado": "17/12/2026 08:22:41",
   "cuadrantes": {
     "ENERO": [
       {
@@ -34422,7 +34422,7 @@
       {
         "agente": "DOLORES LOPEZ",
         "dia": 19,
-        "turno": "D"
+        "turno": "HJ"
       },
       {
         "agente": "DOLORES LOPEZ",
@@ -34457,7 +34457,7 @@
       {
         "agente": "DOLORES LOPEZ",
         "dia": 26,
-        "turno": "CM"
+        "turno": "D"
       },
       {
         "agente": "DOLORES LOPEZ",
@@ -34572,7 +34572,7 @@
       {
         "agente": "PATRICIA",
         "dia": 18,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "PATRICIA",
@@ -34587,7 +34587,7 @@
       {
         "agente": "PATRICIA",
         "dia": 21,
-        "turno": "M"
+        "turno": "CN"
       },
       {
         "agente": "PATRICIA",
@@ -34702,7 +34702,7 @@
       {
         "agente": "J.G. GUNDIN",
         "dia": 13,
-        "turno": "M"
+        "turno": "CN"
       },
       {
         "agente": "J.G. GUNDIN",
@@ -34727,7 +34727,7 @@
       {
         "agente": "J.G. GUNDIN",
         "dia": 18,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "J.G. GUNDIN",
@@ -34882,7 +34882,7 @@
       {
         "agente": "JOSE MARIA",
         "dia": 18,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "JOSE MARIA",
@@ -35192,7 +35192,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 18,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35337,7 +35337,7 @@
       {
         "agente": "ANA ANDRADES",
         "dia": 16,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "ANA ANDRADES",
@@ -35352,7 +35352,7 @@
       {
         "agente": "ANA ANDRADES",
         "dia": 19,
-        "turno": "CM"
+        "turno": "D"
       },
       {
         "agente": "ANA ANDRADES",
@@ -35362,7 +35362,7 @@
       {
         "agente": "ANA ANDRADES",
         "dia": 21,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "ANA ANDRADES",
@@ -35387,7 +35387,7 @@
       {
         "agente": "ANA ANDRADES",
         "dia": 26,
-        "turno": "D"
+        "turno": "M"
       },
       {
         "agente": "ANA ANDRADES",
@@ -35477,12 +35477,12 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 13,
-        "turno": "N"
+        "turno": "CM"
       },
       {
         "agente": "MELCHOR GARCIA",
         "dia": 14,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35492,17 +35492,17 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 16,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "MELCHOR GARCIA",
         "dia": 17,
-        "turno": "M"
+        "turno": "CN"
       },
       {
         "agente": "MELCHOR GARCIA",
         "dia": 18,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35512,7 +35512,7 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 20,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35522,7 +35522,7 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 22,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35647,7 +35647,7 @@
       {
         "agente": "PEDRO GUERRERO",
         "dia": 16,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "PEDRO GUERRERO",
@@ -35672,7 +35672,7 @@
       {
         "agente": "PEDRO GUERRERO",
         "dia": 21,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "PEDRO GUERRERO",
@@ -35822,7 +35822,7 @@
       {
         "agente": "J.A. CORREA",
         "dia": 20,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "J.A. CORREA",
@@ -36097,7 +36097,7 @@
       {
         "agente": "SARMIENTO",
         "dia": 13,
-        "turno": "HN"
+        "turno": "D"
       },
       {
         "agente": "SARMIENTO",
@@ -36112,7 +36112,7 @@
       {
         "agente": "SARMIENTO",
         "dia": 16,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "SARMIENTO",
@@ -36127,7 +36127,7 @@
       {
         "agente": "SARMIENTO",
         "dia": 19,
-        "turno": "D"
+        "turno": "HM"
       },
       {
         "agente": "SARMIENTO",
@@ -36262,7 +36262,7 @@
       {
         "agente": "ANTONIO MALIA",
         "dia": 15,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "ANTONIO MALIA",
@@ -36277,7 +36277,7 @@
       {
         "agente": "ANTONIO MALIA",
         "dia": 18,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "ANTONIO MALIA",
@@ -36432,12 +36432,12 @@
       {
         "agente": "VICTOR GUERRA",
         "dia": 18,
-        "turno": "M"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
         "dia": 19,
-        "turno": "N"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
@@ -36457,12 +36457,12 @@
       {
         "agente": "VICTOR GUERRA",
         "dia": 23,
-        "turno": "M"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
         "dia": 24,
-        "turno": "N"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
@@ -36482,12 +36482,12 @@
       {
         "agente": "VICTOR GUERRA",
         "dia": 28,
-        "turno": "M"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
         "dia": 29,
-        "turno": "N"
+        "turno": "BA"
       },
       {
         "agente": "VICTOR GUERRA",
@@ -37042,7 +37042,7 @@
       {
         "agente": "OFICIAL CORTABARRA",
         "dia": 16,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "OFICIAL CORTABARRA",
@@ -37062,7 +37062,7 @@
       {
         "agente": "OFICIAL CORTABARRA",
         "dia": 20,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "OFICIAL CORTABARRA",
