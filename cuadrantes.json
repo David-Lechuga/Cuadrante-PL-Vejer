@@ -1,5 +1,5 @@
 {
-  "actualizado": "17/12/2026 10:30:20",
+  "actualizado": "22/12/2026 12:14:07",
   "cuadrantes": {
     "ENERO": [
       {
@@ -34640,6 +34640,21 @@
         "turno": "M"
       },
       {
+        "agente": "GRUPO 1",
+        "dia": 13,
+        "turno": "Hm"
+      },
+      {
+        "agente": "GRUPO 1",
+        "dia": 15,
+        "turno": "Ht"
+      },
+      {
+        "agente": "GRUPO 1",
+        "dia": 19,
+        "turno": "HN"
+      },
+      {
         "agente": "J.G. GUNDIN",
         "dia": 1,
         "turno": "D"
@@ -35212,7 +35227,7 @@
       {
         "agente": "J.G. APARICIO",
         "dia": 22,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "J.G. APARICIO",
@@ -35527,7 +35542,7 @@
       {
         "agente": "MELCHOR GARCIA",
         "dia": 23,
-        "turno": "N"
+        "turno": "LD"
       },
       {
         "agente": "MELCHOR GARCIA",
@@ -35687,7 +35702,7 @@
       {
         "agente": "PEDRO GUERRERO",
         "dia": 24,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "PEDRO GUERRERO",
@@ -35837,7 +35852,7 @@
       {
         "agente": "J.A. CORREA",
         "dia": 23,
-        "turno": "M"
+        "turno": "LD"
       },
       {
         "agente": "J.A. CORREA",
@@ -36147,7 +36162,7 @@
       {
         "agente": "SARMIENTO",
         "dia": 23,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "SARMIENTO",
@@ -36312,7 +36327,7 @@
       {
         "agente": "ANTONIO MALIA",
         "dia": 25,
-        "turno": "D"
+        "turno": "HN"
       },
       {
         "agente": "ANTONIO MALIA",
@@ -36917,7 +36932,7 @@
       {
         "agente": "A. CAAMAÑO",
         "dia": 22,
-        "turno": "N"
+        "turno": "BA"
       },
       {
         "agente": "A. CAAMAÑO",
@@ -36937,12 +36952,12 @@
       {
         "agente": "A. CAAMAÑO",
         "dia": 26,
-        "turno": "M"
+        "turno": "BA"
       },
       {
         "agente": "A. CAAMAÑO",
         "dia": 27,
-        "turno": "N"
+        "turno": "BA"
       },
       {
         "agente": "A. CAAMAÑO",
@@ -36962,7 +36977,7 @@
       {
         "agente": "A. CAAMAÑO",
         "dia": 31,
-        "turno": "M"
+        "turno": "BA"
       },
       {
         "agente": "OFICIAL CORTABARRA",
@@ -37072,7 +37087,7 @@
       {
         "agente": "OFICIAL CORTABARRA",
         "dia": 22,
-        "turno": "VA"
+        "turno": "HM"
       },
       {
         "agente": "OFICIAL CORTABARRA",
